@@ -1,5 +1,7 @@
 # metaltura/node
 
+> **Dépôt archivé.** La bibliothèque metaltura tient maintenant dans un seul dépôt, [`metaltura/library`](https://github.com/metaltura/library), à partir de son étiquette [`v3.0.0`](https://github.com/metaltura/library/tree/v3.0.0) (PLAT-1780). Ce dépôt reste lisible à ses étiquettes `v1.0.0` à `v2.1.0`.
+
 Le vocabulaire d'un serveur Node + Express, à côté du métamodèle d'application qu'il ne change pas. Le dépôt `node-react` le relie à React.
 
 ## Ce qu'il contient
